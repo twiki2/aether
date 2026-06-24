@@ -1,0 +1,1 @@
+add_executable(generate_test_file generate_test_file.cpp)

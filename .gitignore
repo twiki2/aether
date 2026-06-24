@@ -1,0 +1,7 @@
+build/
+*.o
+*.a
+*.so
+*.csv
+*.json
+test.bin
